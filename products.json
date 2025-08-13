@@ -1,0 +1,23 @@
+[
+  {
+    "id": "tier1",
+    "name": "Tier 1 \u2014 Starter Prompt",
+    "description": "Great for beginners. Single-use commercial license.",
+    "priceEnv": "STRIPE_PRICE_ID_TIER1",
+    "displayPrice": "$50"
+  },
+  {
+    "id": "tier2",
+    "name": "Tier 2 \u2014 Pro Prompt",
+    "description": "Expanded capabilities and examples.",
+    "priceEnv": "STRIPE_PRICE_ID_TIER2",
+    "displayPrice": "$50"
+  },
+  {
+    "id": "tier3",
+    "name": "Tier 3 \u2014 Elite Prompt",
+    "description": "Full workflows and advanced variants.",
+    "priceEnv": "STRIPE_PRICE_ID_TIER3",
+    "displayPrice": "$50"
+  }
+]

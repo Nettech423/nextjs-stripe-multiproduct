@@ -1,0 +1,1 @@
+export default function Success(){return (<main style={{padding:'2rem'}}><h1>✅ Payment successful</h1><p>Thanks for your purchase.</p><a href='/' className='button' style={{display:'inline-block',marginTop:'1rem'}}>Back to store</a></main>);}

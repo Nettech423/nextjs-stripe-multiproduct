@@ -1,0 +1,1 @@
+export default function Cancel(){return (<main style={{padding:'2rem'}}><h1>❌ Payment canceled</h1><p>Your card was not charged.</p><a href='/' className='button' style={{display:'inline-block',marginTop:'1rem'}}>Back to store</a></main>);}
